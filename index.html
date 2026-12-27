@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Estrattore di numeri</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="container__contenuto">
+            <div class="container__informazioni">
+                <div class="container__testo">
+                    <h1>Estrattore<span class="container__testo-blu"> di numeri</span></h1>
+
+                    <div class="container__campo">
+                        <label class="testo__paragrafo">Quantità di numeri</label>
+                        <input class="container__input" id="quantita" type="number" min="1">
+                    </div>
+                    
+                    <div class="container__campo">
+                        <label class="testo__paragrafo">Dal numero</label>
+                        <input class="container__input" id="da" type="number" min="1">
+                    </div>
+                    
+                    <div class="container__campo">
+                        <label class="testo__paragrafo">Fino al numero</label>
+                        <input class="container__input" id="a" type="number" min="1">
+                    </div>
+                </div>
+                
+                <div class="tentativo container__pulsanti">
+                    <button onclick="estrai()" id="btn-estrai" class="container__pulsante">Estrai</button>
+                    <button onclick="ricomincia()" id="btn-ricomincia" class="container__pulsante-disabilitato" >Ricomincia</button>
+                </div>
+
+                <div class="container__testo" id="risultato">
+                    <label class="testo__paragrafo">Numeri estratti:  nessuno finora</label>
+                </div>
+            </div>
+
+            <img src="./img/ia.png" alt="Una persona con un casco da astronauta" class="container__immagine-persona" />
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
